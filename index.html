@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jiya Patel | Product Manager Portfolio</title>
+  <meta name="description" content="Interactive Product Manager portfolio for Jiya Patel — Data Product, Analytics, AI, Enterprise Platforms, Agile Delivery." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Jiya Patel home">
+      <span class="brand-mark">JP</span>
+      <span class="brand-copy">
+        <strong>Jiya Patel</strong>
+        <small>Data Product Manager</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#match-engine">Match Engine</a>
+      <a href="#case-studies">Case Studies</a>
+      <a href="#pm-lab">PM Lab</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#story-bank">Story Bank</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">◐</button>
+  </header>
+
+  <div class="quick-actions" aria-label="Quick recruiter actions">
+    <button class="quick-action magnet" id="proofModeBtn" type="button">Proof Mode</button>
+    <button class="quick-action magnet" id="sixtySecondBtn" type="button">60-sec mode</button>
+  </div>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Technical PM · Data Products · Enterprise Analytics · AI-curious</p>
+          <h1>I build products that turn messy operations into clear decisions.</h1>
+          <p class="hero-subtitle">
+            I’m Jiya Patel, a PM-focused BIA App Developer Analyst at UPS with a Computer Science foundation,
+            Delta Air Lines software engineering internship experience, SAFe POPM certification, and hands-on
+            delivery across analytics platforms, Agile boards, stakeholder discovery, and cloud data products.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary magnet" href="#case-studies">Explore case studies</a>
+            <a class="btn secondary magnet" href="#contact">Recruiter quick view</a>
+          </div>
+
+          <div class="proof-strip">
+            <button class="proof-card active" data-persona="data">Data PM</button>
+            <button class="proof-card" data-persona="technical">Technical PM</button>
+            <button class="proof-card" data-persona="enterprise">Enterprise PM</button>
+          </div>
+        </div>
+
+        <aside class="command-center reveal delay-1" aria-label="Portfolio command center">
+          <div class="terminal-top">
+            <span></span><span></span><span></span>
+            <p>portfolio_fit.ai</p>
+          </div>
+          <div class="fit-panel">
+            <p class="muted">Recruiter lens</p>
+            <h2 id="personaTitle">Data Product Manager</h2>
+            <p id="personaCopy">
+              Built analytics products with Power BI, BigQuery, GCP, user stories, KPI alignment, and stakeholder-backed prioritization.
+            </p>
+            <div class="signal-grid">
+              <div><strong>135+</strong><span>user stories supported</span></div>
+              <div><strong>60s → &lt;1s</strong><span>dashboard performance gain</span></div>
+              <div><strong>6</strong><span>analytics projects delivered</span></div>
+              <div><strong>95%</strong><span>on-time delivery signal</span></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Scroll to interact</span>
+        <div class="mouse"></div>
+      </div>
+    </section>
+
+    <section class="section marquee-section" aria-label="Product management focus areas">
+      <div class="marquee">
+        <span>Discovery</span><span>Prioritization</span><span>Data Products</span><span>Stakeholder Management</span>
+        <span>Roadmaps</span><span>Agile Delivery</span><span>AI Workflows</span><span>Enterprise Platforms</span>
+        <span>Discovery</span><span>Prioritization</span><span>Data Products</span><span>Stakeholder Management</span>
+      </div>
+    </section>
+
+
+    <section id="match-engine" class="section match-engine-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">The Jiya PM Match Engine</p>
+        <h2>Paste a job description. Test my fit instantly.</h2>
+        <p>
+          This turns my portfolio into a product. Recruiters can evaluate my fit for Data PM,
+          Technical PM, Enterprise PM, AI PM, or Product Analyst roles using proof from my real experience.
+        </p>
+      </div>
+
+      <div class="match-shell reveal">
+        <div class="match-tabs" role="tablist" aria-label="Match engine inputs">
+          <button class="match-tab active" data-match-tab="jd">1. Paste JD</button>
+          <button class="match-tab" data-match-tab="role">2. Pick Role</button>
+          <button class="match-tab" data-match-tab="proof">3. See Proof</button>
+        </div>
+
+        <div class="match-grid">
+          <div class="match-input-panel">
+            <div class="match-pane active" id="matchPane-jd">
+              <h3>Job Description Analyzer</h3>
+              <p>Paste any PM job description below, or use a sample role.</p>
+              <div class="sample-buttons">
+                <button type="button" data-sample="data">Sample Data PM</button>
+                <button type="button" data-sample="technical">Sample Technical PM</button>
+                <button type="button" data-sample="enterprise">Sample Enterprise PM</button>
+              </div>
+              <textarea id="jdInput" placeholder="Paste a Product Manager job description here..."></textarea>
+              <button class="btn primary magnet" id="analyzeFitBtn" type="button">Analyze fit</button>
+            </div>
+
+            <div class="match-pane" id="matchPane-role">
+              <h3>Choose the hiring lens</h3>
+              <p>The site reweights my experience based on the role type.</p>
+              <div class="role-selector">
+                <button class="role-chip active" data-role="data">Data PM</button>
+                <button class="role-chip" data-role="technical">Technical PM</button>
+                <button class="role-chip" data-role="enterprise">Enterprise PM</button>
+                <button class="role-chip" data-role="ai">AI PM</button>
+                <button class="role-chip" data-role="analyst">Product Analyst</button>
+              </div>
+
+              <div class="role-profile" id="roleProfile">
+                <h4>Data PM lens</h4>
+                <p>Prioritizes SQL, BigQuery, Power BI, metrics, dashboards, stakeholder reporting, and analytics product judgment.</p>
+              </div>
+            </div>
+
+            <div class="match-pane" id="matchPane-proof">
+              <h3>Proof, not claims</h3>
+              <p>Turn on proof mode to attach evidence to every major PM claim.</p>
+              <div class="proof-list">
+                <div><strong>Data-driven</strong><span>UPS analytics dashboards, Power BI, BigQuery, SQL, KPIs</span></div>
+                <div><strong>Technical</strong><span>Computer Science degree, Delta SWE internship, cloud/data platform work</span></div>
+                <div><strong>Outcome-oriented</strong><span>Dashboard load time improved from 60+ seconds to under 1 second</span></div>
+                <div><strong>Agile delivery</strong><span>ADO/Jira boards, user stories, acceptance criteria, SAFe POPM</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="match-output-panel">
+            <div class="score-card">
+              <div class="score-ring" id="scoreRing" style="--score: 88">
+                <span id="fitScore">88%</span>
+              </div>
+              <div>
+                <p class="eyebrow">Estimated role fit</p>
+                <h3 id="fitHeadline">Strong Data PM Fit</h3>
+                <p id="fitSummary">Paste a job description to generate a custom match score. The default score reflects my strongest Data PM / Technical PM profile.</p>
+              </div>
+            </div>
+
+            <div class="fit-bars" id="fitBars"></div>
+
+            <div class="match-results">
+              <div>
+                <h4>Strongest matches</h4>
+                <ul id="matchStrengths"></ul>
+              </div>
+              <div>
+                <h4>Potential gaps to address</h4>
+                <ul id="matchGaps"></ul>
+              </div>
+            </div>
+
+            <div class="proof-stack" id="proofStack"></div>
+          </div>
+        </div>
+
+        <div class="ramp-plan">
+          <div>
+            <p class="eyebrow">First 30 days</p>
+            <h3 id="rampTitle">How I would ramp in a Data PM role</h3>
+          </div>
+          <div class="ramp-grid" id="rampGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="jiya-dashboard" class="section jiya-dashboard-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Jiya as a product</p>
+        <h2>A live dashboard of my PM signals</h2>
+        <p>Click a metric to reveal the proof behind the score.</p>
+      </div>
+
+      <div class="dashboard-grid reveal">
+        <div class="metric-orb active" data-metric="data">
+          <span>94%</span>
+          <strong>Data Product Fit</strong>
+        </div>
+        <div class="metric-orb" data-metric="technical">
+          <span>92%</span>
+          <strong>Technical Fluency</strong>
+        </div>
+        <div class="metric-orb" data-metric="stakeholder">
+          <span>88%</span>
+          <strong>Stakeholder Work</strong>
+        </div>
+        <div class="metric-orb" data-metric="agile">
+          <span>90%</span>
+          <strong>Agile Delivery</strong>
+        </div>
+        <div class="metric-orb" data-metric="ai">
+          <span>82%</span>
+          <strong>AI/Product Curiosity</strong>
+        </div>
+      </div>
+
+      <div class="metric-proof reveal" id="metricProof">
+        <h3>Data Product Fit</h3>
+        <p>Proof: UPS analytics products, Power BI, BigQuery, SQL, KPI dashboards, stakeholder reporting workflows, and measurable dashboard performance improvement.</p>
+      </div>
+    </section>
+
+    <section id="ask-portfolio" class="section ask-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Ask my portfolio</p>
+        <h2>A tiny recruiter copilot</h2>
+        <p>Preset questions that answer using only my portfolio evidence.</p>
+      </div>
+
+      <div class="ask-shell reveal">
+        <div class="ask-prompts">
+          <button data-question="fit">Why is Jiya a strong Data PM candidate?</button>
+          <button data-question="technical">How technical is she?</button>
+          <button data-question="case">What is her strongest case study?</button>
+          <button data-question="priority">How does she prioritize?</button>
+          <button data-question="roles">What roles is she best for?</button>
+        </div>
+        <div class="ask-answer" id="askAnswer">
+          <h3>Ask a question</h3>
+          <p>Click a prompt to see a recruiter-ready answer.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="case-studies" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Proof of product thinking</p>
+        <h2>Three recruiter-ready case studies</h2>
+        <p>
+          Each story is structured around problem discovery, stakeholder needs, tradeoffs, execution,
+          launch impact, and what I would improve next.
+        </p>
+      </div>
+
+      <div class="case-layout">
+        <div class="case-tabs reveal">
+          <button class="case-tab active" data-case="audit">UPS Audit Fee Dashboard</button>
+          <button class="case-tab" data-case="migration">SQL → BigQuery Migration</button>
+          <button class="case-tab" data-case="sogs">SOGS Customer Validation</button>
+        </div>
+
+        <article class="case-card reveal delay-1" id="caseCard">
+          <div class="case-kicker" id="caseKicker">Analytics product</div>
+          <h3 id="caseTitle">UPS Audit Fee Dashboard</h3>
+          <p id="caseSummary">
+            Converted a slow, manual reporting workflow into a self-service analytics experience for finance and operations stakeholders.
+          </p>
+
+          <div class="case-metrics" id="caseMetrics">
+            <div><strong>&lt;1 sec</strong><span>load time</span></div>
+            <div><strong>Power BI</strong><span>front end</span></div>
+            <div><strong>BigQuery</strong><span>data layer</span></div>
+          </div>
+
+          <div class="case-content">
+            <div>
+              <h4>Problem</h4>
+              <p id="caseProblem">Stakeholders needed reliable visibility into audit fee performance, but reporting was slow, fragmented, and difficult to use for business decisions.</p>
+            </div>
+            <div>
+              <h4>PM moves</h4>
+              <ul id="caseMoves">
+                <li>Translated stakeholder asks into clear requirements, user stories, and acceptance criteria.</li>
+                <li>Prioritized dashboard pages, filters, and metrics around decision value.</li>
+                <li>Partnered with data/engineering to improve performance and reliability.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Outcome</h4>
+              <p id="caseOutcome">Reduced load time from over one minute to under one second and created a cleaner reporting experience for operational decision-making.</p>
+            </div>
+          </div>
+
+          <button class="btn secondary magnet" id="openDeepDive" type="button">Open deep dive</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section interactive-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Interactive PM skill demo</p>
+        <h2>Prioritization simulator</h2>
+        <p>Recruiters can see how I think: value, feasibility, risk, adoption, and operational urgency.</p>
+      </div>
+
+      <div class="simulator reveal">
+        <div class="sim-controls">
+          <label>
+            Business impact
+            <input type="range" id="impactWeight" min="1" max="5" value="4" />
+          </label>
+          <label>
+            Technical effort penalty
+            <input type="range" id="effortWeight" min="1" max="5" value="3" />
+          </label>
+          <label>
+            Risk urgency
+            <input type="range" id="riskWeight" min="1" max="5" value="3" />
+          </label>
+        </div>
+
+        <div class="backlog" id="backlog"></div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">How I work</p>
+        <h2>My product operating system</h2>
+        <p>A simple framework I use to go from ambiguous stakeholder problem to measurable product outcome.</p>
+      </div>
+
+      <div class="roadmap reveal">
+        <button class="road-step active" data-step="discover">
+          <span>01</span><strong>Discover</strong><small>What hurts?</small>
+        </button>
+        <button class="road-step" data-step="define">
+          <span>02</span><strong>Define</strong><small>What should be built?</small>
+        </button>
+        <button class="road-step" data-step="prioritize">
+          <span>03</span><strong>Prioritize</strong><small>What matters first?</small>
+        </button>
+        <button class="road-step" data-step="deliver">
+          <span>04</span><strong>Deliver</strong><small>How do we ship?</small>
+        </button>
+        <button class="road-step" data-step="measure">
+          <span>05</span><strong>Measure</strong><small>Did it work?</small>
+        </button>
+      </div>
+
+      <div class="road-detail reveal delay-1" id="roadDetail">
+        <h3>Discover</h3>
+        <p>I start by interviewing stakeholders, mapping workflows, identifying pain points, and separating symptoms from root causes.</p>
+      </div>
+    </section>
+
+    <section id="pm-lab" class="section lab-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">LinkedIn + portfolio growth engine</p>
+        <h2>PM Lab: product teardowns and experiments</h2>
+        <p>
+          This section makes the portfolio feel alive. Add one mini-analysis every week and turn each one into a LinkedIn post.
+        </p>
+      </div>
+
+      <div class="lab-grid">
+        <article class="lab-card reveal" data-lab="linkedin">
+          <div class="lab-icon">in</div>
+          <h3>LinkedIn</h3>
+          <p>How can creators become trusted voices faster without gaming the feed?</p>
+          <span>Creator tools · Trust · Ranking</span>
+        </article>
+        <article class="lab-card reveal delay-1" data-lab="fanduel">
+          <div class="lab-icon">FD</div>
+          <h3>FanDuel</h3>
+          <p>How should a Data PM measure personalization, risk, and responsible engagement?</p>
+          <span>Data products · Personalization · Metrics</span>
+        </article>
+        <article class="lab-card reveal delay-2" data-lab="delta">
+          <div class="lab-icon">Δ</div>
+          <h3>Delta</h3>
+          <p>What makes travel disruption tools feel calm, transparent, and useful?</p>
+          <span>Customer experience · Ops · Mobile</span>
+        </article>
+        <article class="lab-card reveal delay-3" data-lab="ups">
+          <div class="lab-icon">UPS</div>
+          <h3>UPS</h3>
+          <p>How can analytics products reduce manual decisions in large operations?</p>
+          <span>Enterprise platforms · BI · Workflow</span>
+        </article>
+      </div>
+
+      <div class="lab-output reveal" id="labOutput">
+        <h3>Click a PM Lab card</h3>
+        <p>Select a product to see a mini teardown prompt you can turn into a LinkedIn carousel or portfolio post.</p>
+      </div>
+    </section>
+
+    <section id="story-bank" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Interview-ready</p>
+        <h2>PM story bank</h2>
+        <p>Clickable STAR stories that map directly to PM interview signals.</p>
+      </div>
+
+      <div class="accordion reveal">
+        <button class="accordion-item">
+          <span>Performance improvement</span>
+          <strong>Dashboard load time 60s → &lt;1s</strong>
+        </button>
+        <div class="accordion-panel">
+          <p><b>Signal:</b> prioritization, technical partnership, customer empathy, measurable impact.</p>
+          <p><b>Story:</b> Users were slowed by a dashboard that took over a minute to load. I helped prioritize performance as a product problem, partnered with technical teams, and improved the experience to under one second.</p>
+        </div>
+
+        <button class="accordion-item">
+          <span>Stakeholder alignment</span>
+          <strong>Turning conflicting asks into one roadmap</strong>
+        </button>
+        <div class="accordion-panel">
+          <p><b>Signal:</b> cross-functional leadership, tradeoff management, influence without authority.</p>
+          <p><b>Story:</b> When stakeholders wanted different reporting views, I brought the conversation back to decisions, metrics, and user workflows so the team could align on the highest-value scope first.</p>
+        </div>
+
+        <button class="accordion-item">
+          <span>Data product thinking</span>
+          <strong>SQL to BigQuery modernization</strong>
+        </button>
+        <div class="accordion-panel">
+          <p><b>Signal:</b> technical fluency, platform thinking, enterprise scalability.</p>
+          <p><b>Story:</b> A long-running data workflow limited usability. I supported modernization toward BigQuery, improving speed and creating a better foundation for analytics products.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section resume-section">
+      <div class="resume-card reveal">
+        <div>
+          <p class="eyebrow">Recruiter quick scan</p>
+          <h2>Why Jiya for Product Management?</h2>
+          <p>
+            I bring the rare combination of technical depth, analytics fluency, Agile delivery, and stakeholder-facing product judgment.
+            I am strongest for Data PM, Technical PM, Analytics PM, and enterprise platform roles.
+          </p>
+        </div>
+        <div class="skills-cloud">
+          <span>Power BI</span><span>BigQuery</span><span>GCP</span><span>SQL</span><span>ADO/Jira</span>
+          <span>SAFe POPM</span><span>Stakeholder Discovery</span><span>User Stories</span><span>KPIs</span>
+          <span>Cloud Data Products</span><span>Operational Efficiency</span><span>AI Workflows</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Let’s build useful products</p>
+        <h2>Contact Jiya</h2>
+        <p>
+          Open to Product Manager, Data Product Manager, Technical Product Manager, and Analytics Product roles.
+        </p>
+        <div class="contact-actions">
+          <a class="btn primary magnet" href="mailto:jiyanpatel103103@gmail.com">Email me</a>
+          <a class="btn secondary magnet" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn ghost magnet" href="resume.pdf">Resume PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <dialog id="sixtySecondDialog">
+    <button class="dialog-close" id="closeSixtySecond" type="button" aria-label="Close">×</button>
+    <div class="sixty-content">
+      <p class="eyebrow">Recruiter 60-second mode</p>
+      <h2>Jiya Patel</h2>
+      <p><strong>Best fit:</strong> Data Product Manager, Technical Product Manager, Enterprise Analytics PM, Product Analyst.</p>
+      <div class="sixty-grid">
+        <div><strong>1</strong><span>Computer Science foundation + Delta SWE internship</span></div>
+        <div><strong>2</strong><span>UPS analytics product experience across Power BI, BigQuery, GCP, SQL</span></div>
+        <div><strong>3</strong><span>Product delivery across user stories, acceptance criteria, ADO/Jira, SAFe POPM</span></div>
+        <div><strong>4</strong><span>Measurable impact: dashboard load time 60+ seconds to under 1 second</span></div>
+      </div>
+      <p><strong>Start here:</strong> UPS Audit Fee Dashboard case study, then test a JD in the Match Engine.</p>
+    </div>
+  </dialog>
+
+  <dialog id="deepDiveDialog">
+    <button class="dialog-close" id="closeDeepDive" type="button" aria-label="Close">×</button>
+    <div id="deepDiveContent"></div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
